@@ -1,0 +1,61 @@
+{
+  "recipe": "sentinel-lite",
+  "model_alias": "starter",
+  "model_id": "Qwen/Qwen3-1.7B",
+  "loaded_base_revision": "a972f4304f86a0a705d35b378d7a7675d58063a7",
+  "catalog_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "repository_commit": "f0cfd051e4077d6e904991fcd392157d2d3a814a",
+  "gpu": "Tesla T4",
+  "gpu_bytes": 15637086208,
+  "python": "3.13.16",
+  "package_versions": {
+    "unsloth": "2026.11.12",
+    "unsloth_zoo": "2026.11.12",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "trl": "0.22.2",
+    "peft": "0.21.2",
+    "datasets": "4.3.0"
+  },
+  "settings": {
+    "model": "starter",
+    "recipe": "sentinel-lite",
+    "rank": 16,
+    "alpha": 32,
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "max_seq_length": 1024,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "seed": 42
+  },
+  "enable_thinking": false,
+  "generation": {
+    "max_new_tokens": 256,
+    "do_sample": false
+  },
+  "training_seconds": 320.13,
+  "train_metrics": {
+    "source": "original training run"
+  },
+  "peak_allocated_gpu_bytes": 1721821696,
+  "data_sha256": {
+    "train": "6d909cf556b03c4d839508a839f533cb133f7ca59b1e980fec2ca0216e2d254b",
+    "valid": "a6e0d72b43aa99e38a733e8a1086827301f4a255162a6c5288c46c390ac60952",
+    "eval": "fa4cb6fc592e2871f84e97e4cc2eda60fe6d4712c7c50f08fe463618a5615b83"
+  },
+  "split_sizes": {
+    "train": 240,
+    "valid": 40,
+    "eval": 60
+  },
+  "export_completed": true,
+  "export_seconds": 715.7440869679999,
+  "gguf_files": [
+    {
+      "name": "Qwen3-1.7B.Q4_K_M.gguf",
+      "path": "gguf_gguf/Qwen3-1.7B.Q4_K_M.gguf",
+      "bytes": 1107409408
+    }
+  ]
+}
