@@ -1,0 +1,25 @@
+project_name: Sentinel-Lite
+slug: sentinel-lite
+event: qwen-local-hackathon-2026
+members:
+- name: Mansoor Ahmad Jan
+  github: MansoorAhmadJan
+one_liner: Privacy-first local AI for defensive cybersecurity incident triage with analyst-assisted severity policy.
+base_model: Qwen/Qwen3-1.7B
+training_tool: unsloth
+training_platform: colab
+method: qlora
+dataset:
+  description: Synthetic defensive incident reports; 240 training examples, 40 validation examples and 60 evaluation examples.
+  size: 240
+  link: https://github.com/MansoorAhmadJan/Sentinel-Lite/tree/main/sentinel-lite-dataset-v1.0
+model_link: https://huggingface.co/MansoorAhmadJan/Sentinel-Lite-Qwen3-1.7B-GGUF
+quantization: Q4_K_M
+runtime: Ollama
+hardware_tested: Windows laptop; HP ZBook Fury 17 G7, 32 GB RAM; training on Google Colab Tesla T4
+demo_video: ''
+repo_link: https://github.com/MansoorAhmadJan/Sentinel-Lite
+before_after:
+  prompt: "Privacy staff confirmed a large set of restricted clinical files was published publicly and copied by unauthorized recipients."
+  base_output: "{\n  \"category\": \"data_exposure\",\n  \"severity\": \"high\",\n  \"affected_assets\": [\"clinical files\"],\n  \"incident_summary\": \"A large set of restricted clinical files was published publicly and copied by unauthorized recipients.\",\n  \"observed_impact\": \"Confirmed data exposure and unauthorized access to sensitive clinical information.\",\n  \"missing_information\": [\"Details on the scale of the exposure, affected individuals, and the nature of the unauthorized copies\"],\n  \"recommended_actions\": [\n    \"Contain the breach by isolating affected systems and notifying relevant stakeholders.\",\n    \"Conduct a forensic investigation to determine the source and method of the breach.\",\n    \"Reassess access controls and encryption protocols for sensitive data.\",\n    \"Notify regulatory authorities and affected patients if required by law.\",\n    \"Implement additional monitoring and encryption for clinical data.\"\n  ],\n  \"escalation_required\": true\n}"
+  finetuned_output: "{\"category\": \"data_exposure\", \"severity\": \"critical\", \"affected_assets\": [\"restricted clinical files\"], \"incident_summary\": \"Confirmed significant unauthorized disclosure and copying of restricted clinical files.\", \"observed_impact\": \"Restricted records publicly published and copied by unauthorized recipients.\", \"missing_information\": [\"affected patients\", \"recovery status\"], \"recommended_actions\": [\"Escalate immediately to incident response and privacy teams\", \"Preserve evidence\"], \"escalation_required\": true}"
