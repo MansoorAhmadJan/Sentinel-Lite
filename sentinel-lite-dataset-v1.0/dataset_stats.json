@@ -1,0 +1,72 @@
+{
+  "train": {
+    "rows": 240,
+    "scenario_families": 80,
+    "category_counts": {
+      "unauthorized_access": 36,
+      "unknown": 33,
+      "phishing": 33,
+      "lost_or_stolen_device": 36,
+      "suspicious_activity": 36,
+      "data_exposure": 36,
+      "malware": 30
+    },
+    "severity_counts": {
+      "low": 54,
+      "medium": 87,
+      "high": 60,
+      "critical": 21,
+      "unknown": 18
+    },
+    "sha256": "6d909cf556b03c4d839508a839f533cb133f7ca59b1e980fec2ca0216e2d254b"
+  },
+  "valid": {
+    "rows": 40,
+    "scenario_families": 40,
+    "category_counts": {
+      "data_exposure": 6,
+      "unauthorized_access": 5,
+      "phishing": 7,
+      "lost_or_stolen_device": 6,
+      "suspicious_activity": 5,
+      "unknown": 5,
+      "malware": 6
+    },
+    "severity_counts": {
+      "critical": 3,
+      "medium": 17,
+      "low": 7,
+      "high": 9,
+      "unknown": 4
+    },
+    "sha256": "a6e0d72b43aa99e38a733e8a1086827301f4a255162a6c5288c46c390ac60952"
+  },
+  "eval": {
+    "rows": 60,
+    "scenario_families": 60,
+    "category_counts": {
+      "data_exposure": 9,
+      "malware": 9,
+      "unknown": 9,
+      "suspicious_activity": 7,
+      "phishing": 9,
+      "unauthorized_access": 9,
+      "lost_or_stolen_device": 8
+    },
+    "severity_counts": {
+      "critical": 4,
+      "high": 16,
+      "low": 13,
+      "medium": 22,
+      "unknown": 5
+    },
+    "sha256": "fa4cb6fc592e2871f84e97e4cc2eda60fe6d4712c7c50f08fe463618a5615b83"
+  },
+  "quality_checks": {
+    "unique_normalized_prompts": 340,
+    "distinct_scenario_families": 180,
+    "cross_split_high_overlap_pairs": [],
+    "json_schema_validation": "passed",
+    "tokenizer_validation": "not run; verify in Colab before training"
+  }
+}
