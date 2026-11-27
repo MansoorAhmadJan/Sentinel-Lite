@@ -1,0 +1,11 @@
+*.gguf
+*.safetensors
+*.pt
+*.pth
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.zip
