@@ -8,6 +8,12 @@ Sentinel-Lite turns an English incident narrative into an eight-field structured
 
 **Model:** [Sentinel-Lite Qwen3-1.7B GGUF](https://huggingface.co/MansoorAhmadJan/Sentinel-Lite-Qwen3-1.7B-GGUF)
 
+## Integration with CTMS
+
+Sentinel-Lite V2 is also integrated into [CTMS — Security Operations Platform](https://github.com/MansoorAhmadJan/THREAT-Mangment-System) as an optional, locally hosted incident triage assistant. Analysts can request a summary, suggested severity, missing information and defensive recommendations from an incident record. The results are advisory and do not modify incidents or execute actions.
+
+The integration was demonstrated on two synthetic incidents and shipped with CTMS's 131 passing regression tests. These tests verify application behavior, not model accuracy.
+
 ## Run locally
 
 Prerequisites: Python 3.12, Ollama (tested on Windows with 0.40.18), and approximately 1.11 GB for the model plus runtime storage. Install Ollama first and start its local service.
